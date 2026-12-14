@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Кинотеатр</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="email">Email</string>
+    <string name="sign_in">Войти</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="role_client">Клиент</string>
+    <string name="role_worker">Сотрудник</string>
+    <string name="search_hint">Поиск фильма...</string>
+</resources>

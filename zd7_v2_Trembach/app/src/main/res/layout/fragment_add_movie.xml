@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Добавление фильма"
+            android:textColor="@color/accent"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <LinearLayout
+            android:id="@+id/llApiSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <EditText
+                android:id="@+id/etApiQuery"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Название для поиска"
+                android:textColor="@color/white"
+                android:textColorHint="@color/light_gray" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSearchApi"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:text="Найти"
+                android:textSize="12sp"
+                android:textColor="@color/white"
+                android:background="@drawable/bg_button"/>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Название фильма"
+            android:textColor="@color/white"
+            android:textColorHint="@color/light_gray" />
+
+        <EditText
+            android:id="@+id/etGenre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Жанр"
+            android:textColor="@color/white"
+            android:textColorHint="@color/light_gray" />
+
+        <EditText
+            android:id="@+id/etDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Длительность (в минутах)"
+            android:inputType="number"
+            android:textColorHint="@color/light_gray"/>
+
+        <EditText
+            android:id="@+id/etImageUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="URL постера"
+            android:textColor="@color/white"
+            android:textColorHint="@color/light_gray" />
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Описание"
+            android:textColor="@color/white"
+            android:textColorHint="@color/light_gray" />
+        <EditText
+            android:id="@+id/etAgeLimit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Возрастное ограничение (0, 6, 12, 16, 18)"
+            android:textColorHint="@color/light_gray"
+            android:inputType="number" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSaveMovie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_button"
+            android:text="Сохранить"
+            android:textColor="@color/white" />
+    </LinearLayout>
+</ScrollView>

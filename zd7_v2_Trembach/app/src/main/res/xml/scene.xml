@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:motion="http://schemas.android.com/apk/res-auto">
+
+    <ConstraintSet android:id="@+id/start">
+        <Constraint android:id="@+id/cardMovies"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent" />
+
+        <Constraint android:id="@+id/cardClients"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent" />
+
+        <Constraint android:id="@+id/cardTickets"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent" />
+    </ConstraintSet>
+
+    <ConstraintSet android:id="@+id/next">
+        <Constraint android:id="@+id/cardMovies"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:alpha="0.3"
+            android:scaleX="0.7"
+            android:scaleY="0.7"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.0" />
+        <Constraint android:id="@+id/cardClients"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:alpha="0.3"
+            android:scaleX="0.7"
+            android:scaleY="0.7"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.0" />
+        <Constraint android:id="@+id/cardTickets"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:alpha="0.3"
+            android:scaleX="0.7"
+            android:scaleY="0.7"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="0.0" />
+    </ConstraintSet>
+
+    <ConstraintSet android:id="@+id/previous">
+        <Constraint android:id="@+id/cardMovies"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:alpha="0.3"
+            android:scaleX="0.7"
+            android:scaleY="0.7"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="1.0" />
+        <Constraint android:id="@+id/cardClients"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:alpha="0.3"
+            android:scaleX="0.7"
+            android:scaleY="0.7"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="1.0" />
+        <Constraint android:id="@+id/cardTickets"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:alpha="0.3"
+            android:scaleX="0.7"
+            android:scaleY="0.7"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintHorizontal_bias="1.0" />
+    </ConstraintSet>
+
+    <Transition
+        android:id="@+id/forward"
+        motion:constraintSetStart="@id/start"
+        motion:constraintSetEnd="@id/next"
+        motion:duration="500">
+        <OnSwipe
+            motion:dragDirection="dragLeft"
+            motion:touchAnchorSide="left" />
+    </Transition>
+
+    <Transition
+        android:id="@+id/backward"
+        motion:constraintSetStart="@id/start"
+        motion:constraintSetEnd="@id/previous"
+        motion:duration="500">
+        <OnSwipe
+            motion:dragDirection="dragRight"
+            motion:touchAnchorSide="right" />
+    </Transition>
+</MotionScene>
